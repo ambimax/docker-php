@@ -10,9 +10,8 @@ jobs:
     strategy:
       matrix:
         WORKDIR:
-          - 8.2/alpine3.23
-          - 8.2/trixie
           - 8.3/trixie
+          - 8.4/trixie
         os: [ubuntu-latest, self-hosted]
     runs-on: ${{ matrix.os }}
     steps:
@@ -63,9 +62,8 @@ jobs:
     strategy:
       matrix:
         WORKDIR:
-          - 8.2/alpine3.23
-          - 8.2/trixie
           - 8.3/trixie
+          - 8.4/trixie
     timeout-minutes: 20
     steps:
       - name: Checkout repository

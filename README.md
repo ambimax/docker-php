@@ -24,6 +24,11 @@ Currently supported Frameworks and Apps:
 |---------------|---------------------------------------------------------------------------|
 | Debian Trixie | [ambimax/php-8.3-trixie](https://hub.docker.com/r/ambimax/php-8.3-trixie) |
 
+### PHP 8.4
+| Distro        | Image                                                                     |
+|---------------|---------------------------------------------------------------------------|
+| Debian Trixie | [ambimax/php-8.4-trixie](https://hub.docker.com/r/ambimax/php-8.4-trixie) |
+
 
 **Older images** can be found on https://hub.docker.com/u/ambimax
 
@@ -33,6 +38,7 @@ Currently supported Frameworks and Apps:
 |-------------|------------------------------------------------------------------------------------------|
 | 8.2         | [template/components/php/8.2/assets/all.env](template/components/php/8.2/assets/all.env) |
 | 8.3         | [template/components/php/8.3/assets/all.env](template/components/php/8.3/assets/all.env) |
+| 8.4         | [template/components/php/8.4/assets/all.env](template/components/php/8.4/assets/all.env) |
 
 
 ## End Of Life
@@ -41,67 +47,68 @@ Currently supported Frameworks and Apps:
 |---------------|-------------|
 | PHP 8.2       | 2026-12-31  |
 | PHP 8.3       | 2027-12-31  |
+| PHP 8.4       | 2028-12-31  |
 | Alpine 3.23   | 2027-11-01  |
 | Debian Trixie | 2030-06-30  |
 
 
 ## Installed php extensions
 
-| PHP Module   | 8.2   | 8.3   |
-|--------------|-------|-------|
-| apcu         |  ✓  |  ✓  |
-| bcmath       |  ✓  |  ✓  |
-| calendar     |  ✓  |  ✓  |
-| Core         |  ✓  |  ✓  |
-| ctype        |  ✓  |  ✓  |
-| curl         |  ✓  |  ✓  |
-| date         |  ✓  |  ✓  |
-| dom          |  ✓  |  ✓  |
-| exif         |  ✓  |  ✓  |
-| fileinfo     |  ✓  |  ✓  |
-| filter       |  ✓  |  ✓  |
-| ftp          |  ✓  |  ✓  |
-| gd           |  ✓  |  ✓  |
-| gettext      |  ✓  |  ✓  |
-| gmp          |  ✓  |  ✓  |
-| hash         |  ✓  |  ✓  |
-| iconv        |  ✓  |  ✓  |
-| igbinary     |  ✓  |  ✓  |
-| intl         |  ✓  |  ✓  |
-| json         |  ✓  |  ✓  |
-| libxml       |  ✓  |  ✓  |
-| lzf          |  ✓  |  ✓  |
-| mbstring     |  ✓  |  ✓  |
-| memcached    |  ✓  |  ✓  |
-| mysqlnd      |  ✓  |  ✓  |
-| openssl      |  ✓  |  ✓  |
-| pcre         |  ✓  |  ✓  |
-| PDO          |  ✓  |  ✓  |
-| pdo_mysql    |  ✓  |  ✓  |
-| pdo_sqlite   |  ✓  |  ✓  |
-| Phar         |  ✓  |  ✓  |
-| posix        |  ✓  |  ✓  |
-| random       |  ✓  |  ✓  |
-| readline     |  ✓  |  ✓  |
-| redis        |  ✓  |  ✓  |
-| Reflection   |  ✓  |  ✓  |
-| session      |  ✓  |  ✓  |
-| SimpleXML    |  ✓  |  ✓  |
-| soap         |  ✓  |  ✓  |
-| sockets      |  ✓  |  ✓  |
-| sodium       |  ✓  |  ✓  |
-| SPL          |  ✓  |  ✓  |
-| sqlite3      |  ✓  |  ✓  |
-| standard     |  ✓  |  ✓  |
-| tokenizer    |  ✓  |  ✓  |
-| xml          |  ✓  |  ✓  |
-| xmlreader    |  ✓  |  ✓  |
-| xmlrpc       |  ✓  |  ✓  |
-| xmlwriter    |  ✓  |  ✓  |
-| xsl          |  ✓  |  ✓  |
-| Zend OPcache |  ✓  |  ✓  |
-| zip          |  ✓  |  ✓  |
-| zlib         |  ✓  |  ✓  |
+| PHP Module   | 8.2   | 8.3   | 8.4   |
+|--------------|-------|-------|-------|
+| apcu         |  ✓  |  ✓  |  ✓  |
+| bcmath       |  ✓  |  ✓  |  ✓  |
+| calendar     |  ✓  |  ✓  |  ✓  |
+| Core         |  ✓  |  ✓  |  ✓  |
+| ctype        |  ✓  |  ✓  |  ✓  |
+| curl         |  ✓  |  ✓  |  ✓  |
+| date         |  ✓  |  ✓  |  ✓  |
+| dom          |  ✓  |  ✓  |  ✓  |
+| exif         |  ✓  |  ✓  |  ✓  |
+| fileinfo     |  ✓  |  ✓  |  ✓  |
+| filter       |  ✓  |  ✓  |  ✓  |
+| ftp          |  ✓  |  ✓  |  ✓  |
+| gd           |  ✓  |  ✓  |  ✓  |
+| gettext      |  ✓  |  ✓  |  ✓  |
+| gmp          |  ✓  |  ✓  |  ✓  |
+| hash         |  ✓  |  ✓  |  ✓  |
+| iconv        |  ✓  |  ✓  |  ✓  |
+| igbinary     |  ✓  |  ✓  |  ✓  |
+| intl         |  ✓  |  ✓  |  ✓  |
+| json         |  ✓  |  ✓  |  ✓  |
+| libxml       |  ✓  |  ✓  |  ✓  |
+| lzf          |  ✓  |  ✓  |  ✓  |
+| mbstring     |  ✓  |  ✓  |  ✓  |
+| memcached    |  ✓  |  ✓  |  ✓  |
+| mysqlnd      |  ✓  |  ✓  |  ✓  |
+| openssl      |  ✓  |  ✓  |  ✓  |
+| pcre         |  ✓  |  ✓  |  ✓  |
+| PDO          |  ✓  |  ✓  |  ✓  |
+| pdo_mysql    |  ✓  |  ✓  |  ✓  |
+| pdo_sqlite   |  ✓  |  ✓  |  ✓  |
+| Phar         |  ✓  |  ✓  |  ✓  |
+| posix        |  ✓  |  ✓  |  ✓  |
+| random       |  ✓  |  ✓  |  ✓  |
+| readline     |  ✓  |  ✓  |  ✓  |
+| redis        |  ✓  |  ✓  |  ✓  |
+| Reflection   |  ✓  |  ✓  |  ✓  |
+| session      |  ✓  |  ✓  |  ✓  |
+| SimpleXML    |  ✓  |  ✓  |  ✓  |
+| soap         |  ✓  |  ✓  |  ✓  |
+| sockets      |  ✓  |  ✓  |  ✓  |
+| sodium       |  ✓  |  ✓  |  ✓  |
+| SPL          |  ✓  |  ✓  |  ✓  |
+| sqlite3      |  ✓  |  ✓  |  ✓  |
+| standard     |  ✓  |  ✓  |  ✓  |
+| tokenizer    |  ✓  |  ✓  |  ✓  |
+| xml          |  ✓  |  ✓  |  ✓  |
+| xmlreader    |  ✓  |  ✓  |  ✓  |
+| xmlrpc       |  ✓  |  ✓  |  ✓  |
+| xmlwriter    |  ✓  |  ✓  |  ✓  |
+| xsl          |  ✓  |  ✓  |  ✓  |
+| Zend OPcache |  ✓  |  ✓  |  ✓  |
+| zip          |  ✓  |  ✓  |  ✓  |
+| zlib         |  ✓  |  ✓  |  ✓  |
 
 
 ## Docker Examples

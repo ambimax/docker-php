@@ -1,8 +1,8 @@
 {
   "images": {
     "8.2": ["8.2/alpine3.23:alpine3.23", "8.2/trixie:trixie"],
-    "8.3": ["8.3/trixie:trixie"]
-
+    "8.3": ["8.3/trixie:trixie"],
+    "8.4": ["8.4/trixie:trixie"]
   },
   "shared_assets": "template/assets",
   "shared_variables": "template/variables.json",
